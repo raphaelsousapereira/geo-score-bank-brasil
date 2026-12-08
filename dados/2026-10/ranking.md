@@ -40,8 +40,6 @@ PANDORA BANK SCORE Ω 1.0.0. Prontidão do site para citação por IA, 0–1000,
 | Banestes | 67 | 31 | 48 | 15 | 54 | 42 | 53 | 46 | 100 | 70 |
 | Inter | 58 | 36 | 64 | 3 | 43 | 10 | 47 | 64 | 87 | 70 |
 
-Pesos: Acesso e indexação por IA 10, Identidade da instituição 12, Conformidade regulatória 12, Transparência de produto e tarifas 14, Respostas citáveis 12, Perguntas do setor 10, Arquitetura de links 8, Prontidão para agentes 8, Padrão visual e acessibilidade 6, Maturidade institucional 8.
-
 Sensibilidade (pesos iguais): PagBank × Nubank; Agibank × PicPay; Bradesco × Banco do Nordeste; Bradesco × PicPay; Bradesco × Banestes; Banco do Nordeste × PicPay; Banco do Nordeste × Banestes trocam de ordem.
 
 ## Alertas

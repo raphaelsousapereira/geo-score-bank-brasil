@@ -1,0 +1,14 @@
+{
+ "schema": "pandora-bank-score/1",
+ "engine": "PANDORA BANK SCORE Ω",
+ "version": "1.0.0",
+ "banco": "Banco do Brasil",
+ "url": "https://www.bb.com.br/",
+ "url_final": null,
+ "nota": null,
+ "faixa": "sem medida",
+ "cobertura_pct": 0,
+ "no_ranking": false,
+ "motivo": "a home tem 1 palavras visíveis sem JavaScript: não há conteúdo para auditar",
+ "dimensoes": []
+}

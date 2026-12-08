@@ -42,8 +42,6 @@ PANDORA BANK SCORE Ω 1.0.0. Prontidão do site para citação por IA, 0–1000,
 | Inter | 59 | 37 | 64 | 3 | 44 | 10 | 80 | 64 | 86 | 76 |
 | Will Bank | 66 | 35 | 0 | 12 | 51 | 23 | 0 | 64 | 53 | 22 |
 
-Pesos: Acesso e indexação por IA 10, Identidade da instituição 12, Conformidade regulatória 12, Transparência de produto e tarifas 14, Respostas citáveis 12, Perguntas do setor 10, Arquitetura de links 8, Prontidão para agentes 8, Padrão visual e acessibilidade 6, Maturidade institucional 8.
-
 Sensibilidade (pesos iguais): BS2 × Agibank; BS2 × Banestes; Sicoob × Banestes; Bradesco × PicPay; Banco do Nordeste × Inter trocam de ordem.
 
 ## Fora do ranking

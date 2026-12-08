@@ -1,0 +1,313 @@
+{
+ "schema": "pandora-bank-score/1",
+ "engine": "PANDORA BANK SCORE Ω",
+ "version": "1.0.0",
+ "banco": "Cora",
+ "url": "https://www.cora.com.br/",
+ "url_final": "https://www.cora.com.br/",
+ "nota": 684,
+ "faixa": "Forte",
+ "cobertura_pct": 100,
+ "no_ranking": true,
+ "motivo": null,
+ "dimensoes": [
+  {
+   "id": "acesso",
+   "rotulo": "Acesso e indexação por IA",
+   "nota": 100.0,
+   "fonte": "GEO SCORE: acesso de robôs de IA, llms.txt e sitemap",
+   "medido": true
+  },
+  {
+   "id": "identidade",
+   "rotulo": "Identidade da instituição",
+   "nota": 87.9,
+   "fonte": "GEO SCORE: identidade, NAP, schema, grafo, schema × texto, sameAs",
+   "medido": true
+  },
+  {
+   "id": "conformidade",
+   "rotulo": "Conformidade regulatória",
+   "nota": 72.4,
+   "fonte": "PANDORA POLÍTICAS (finanças + corporativo)",
+   "medido": true
+  },
+  {
+   "id": "transparencia",
+   "rotulo": "Transparência de produto e tarifas",
+   "nota": 32.2,
+   "fonte": "verificações bancárias 60% + PANDORA DADOS 40%",
+   "medido": true
+  },
+  {
+   "id": "respostas",
+   "rotulo": "Respostas citáveis",
+   "nota": 61.0,
+   "fonte": "GEO SCORE: respostas citáveis, perguntas de LLM, E-E-A-T",
+   "medido": true
+  },
+  {
+   "id": "perguntas_setor",
+   "rotulo": "Perguntas do setor",
+   "nota": 30.0,
+   "fonte": "PANDORA PAA (perguntas dos bancos da rodada)",
+   "medido": true
+  },
+  {
+   "id": "links",
+   "rotulo": "Arquitetura de links",
+   "nota": 77.6,
+   "fonte": "PANDORA LINKS SITE",
+   "medido": true
+  },
+  {
+   "id": "agentes",
+   "rotulo": "Prontidão para agentes",
+   "nota": 83.8,
+   "fonte": "AGENTIC (base técnica) 50% + CONVERTA 360 50%",
+   "medido": true
+  },
+  {
+   "id": "visual",
+   "rotulo": "Padrão visual e acessibilidade",
+   "nota": 79.5,
+   "fonte": "PANDORA PADRÃO (navegador)",
+   "medido": true
+  },
+  {
+   "id": "maturidade",
+   "rotulo": "Maturidade institucional",
+   "nota": 83.8,
+   "fonte": "PANDORA SLUGS",
+   "medido": true
+  }
+ ],
+ "alertas": [],
+ "partes": {
+  "geo_dims": {
+   "acesso_ia": [
+    100.0,
+    7
+   ],
+   "porteiro": [
+    null,
+    4
+   ],
+   "identidade": [
+    89.1,
+    8
+   ],
+   "nap": [
+    100.0,
+    5
+   ],
+   "tipo_schema": [
+    78.6,
+    5
+   ],
+   "grafo": [
+    100.0,
+    5
+   ],
+   "schema_texto": [
+    85.4,
+    5
+   ],
+   "autoridade": [
+    70.0,
+    4
+   ],
+   "citabilidade": [
+    55.1,
+    8
+   ],
+   "dados": [
+    20.6,
+    6
+   ],
+   "perguntas": [
+    80.0,
+    5
+   ],
+   "perguntas_setor": [
+    null,
+    3
+   ],
+   "eeat": [
+    51.5,
+    5
+   ],
+   "llms_sitemap": [
+    100.0,
+    4
+   ],
+   "links": [
+    null,
+    3
+   ],
+   "maturidade": [
+    null,
+    3
+   ],
+   "blog": [
+    null,
+    3
+   ],
+   "base_tecnica": [
+    96.0,
+    5
+   ],
+   "velocidade": [
+    null,
+    5
+   ],
+   "padrao": [
+    79.5,
+    4
+   ]
+  },
+  "politicas": 72.4,
+  "links": 77.6,
+  "converta": 71.6,
+  "slugs": 83.8,
+  "transparencia": 40.0,
+  "paa": 30.0
+ },
+ "transparencia": [
+  {
+   "id": "taxa",
+   "verificacao": "taxa de juros com período (% a.m. ou % a.a.) no texto",
+   "max": 25,
+   "pontos": 0,
+   "ok": false,
+   "evidencia": null,
+   "correcao": "Publicar as taxas de cada produto de crédito em texto, com o período (ex.: 2,99% a.m.) e a data da tabela."
+  },
+  {
+   "id": "cet",
+   "verificacao": "CET (custo efetivo total) mencionado",
+   "max": 20,
+   "pontos": 0,
+   "ok": false,
+   "evidencia": null,
+   "correcao": "Mostrar o CET ao lado de cada taxa de crédito, em texto, não só em simulador ou PDF."
+  },
+  {
+   "id": "tarifas",
+   "verificacao": "página de tarifas ligada da home e aberta",
+   "max": 20,
+   "pontos": 20,
+   "ok": true,
+   "evidencia": {
+    "url": "https://www.cora.com.br/tarifas-cora/",
+    "trecho": "HTTP 200"
+   },
+   "correcao": ""
+  },
+  {
+   "id": "cdi",
+   "verificacao": "rendimento em % do CDI no texto",
+   "max": 15,
+   "pontos": 0,
+   "ok": false,
+   "evidencia": null,
+   "correcao": "Escrever o rendimento da conta e dos investimentos em % do CDI, em texto, com a data."
+  },
+  {
+   "id": "schema",
+   "verificacao": "produto financeiro marcado no JSON-LD",
+   "max": 20,
+   "pontos": 20,
+   "ok": true,
+   "evidencia": {
+    "url": "https://www.cora.com.br/boletos/",
+    "trecho": "paymentservice"
+   },
+   "correcao": ""
+  }
+ ],
+ "perguntas_setor": {
+  "nota": 30.0,
+  "comuns": {
+   "comuns": 10,
+   "cobertas": 1,
+   "parciais": 4,
+   "ausentes": 5
+  },
+  "minimo_bancos": 3,
+  "resumo": {
+   "sites": 15,
+   "sites_lidos": 15,
+   "concorrentes_lidos": 14,
+   "paginas": 351,
+   "perguntas": 2114,
+   "grupos": 1609,
+   "lacunas": 1524,
+   "lacunas_abertas": 1321,
+   "lacunas_parciais": 203,
+   "alta": 5,
+   "cobertas": 24,
+   "exclusivas_marca": 61,
+   "termos_ausentes": 14,
+   "temas_sem_marca": 62,
+   "por_concorrente": {
+    "agibank.com.br": 123,
+    "banestes.com.br": 121,
+    "bnb.gov.br": 1,
+    "bancobs2.com.br": 45,
+    "inter.co": 12,
+    "novo.brb.com.br": 35,
+    "mercadopago.com.br": 150,
+    "nubank.com.br": 492,
+    "neon.com.br": 571,
+    "picpay.com": 1,
+    "willbank.com.br": 0,
+    "safra.com.br": 44,
+    "pagbank.com.br": 18,
+    "sicoob.com.br": 6
+   }
+  },
+  "status": "ok",
+  "lacunas_comuns": [
+   "Como recebo transferências internacionais?",
+   "Como recuperar a senha de 4 dígitos?",
+   "Quem pode investir em CDB?",
+   "Quero negociar minha dívida. O que faço?",
+   "É possível transformar uma Conta Salário em uma Conta corrente ou em uma conta de poupança?"
+  ]
+ },
+ "prioridades": [
+  {
+   "dimensao": "Transparência de produto e tarifas",
+   "correcao": "Publicar as taxas de cada produto de crédito em texto, com o período (ex.: 2,99% a.m.) e a data da tabela.",
+   "fonte": "BANK SCORE"
+  },
+  {
+   "dimensao": "Transparência de produto e tarifas",
+   "correcao": "Mostrar o CET ao lado de cada taxa de crédito, em texto, não só em simulador ou PDF.",
+   "fonte": "BANK SCORE"
+  },
+  {
+   "dimensao": "Transparência de produto e tarifas",
+   "correcao": "Escrever o rendimento da conta e dos investimentos em % do CDI, em texto, com a data.",
+   "fonte": "BANK SCORE"
+  },
+  {
+   "dimensao": "Respostas citáveis",
+   "correcao": "Publique um bloco \"Fatos essenciais\" com 3 a 8 fatos curtos (quem, onde, desde quando, o que faz), com datas.",
+   "fonte": "CAPSULE"
+  },
+  {
+   "dimensao": "Dados citáveis",
+   "correcao": "Feche a página com uma seção \"Referências\": cada fonte com autor, título, ano e link.",
+   "fonte": "DADOS"
+  },
+  {
+   "dimensao": "Respostas citáveis",
+   "correcao": "Logo abaixo de cada título, escreva 2 a 4 frases que respondam sozinhas, nomeando a marca e com um número ou lugar.",
+   "fonte": "CAPSULE"
+  }
+ ],
+ "erros_motores": {},
+ "escopo": "Prontidão do site para citação por IA; não mede presença real nas IAs, saúde financeira nem qualidade do produto. Pesos são hipótese de projeto."
+}

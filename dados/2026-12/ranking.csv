@@ -1,0 +1,15 @@
+posicao,banco,site,nota,faixa,cobertura_pct,acesso,identidade,conformidade,transparencia,respostas,perguntas_setor,links,agentes,visual,maturidade
+1,Neon,https://neon.com.br/,694,Forte,100,71,76,69,48,61,75,83,85,80,64
+2,Cora,https://www.cora.com.br/,684,Forte,100,100,88,72,32,61,30,78,84,80,84
+3,Mercado Pago,https://www.mercadopago.com.br/,678,Forte,100,78,84,59,59,56,33,77,73,100,83
+4,Safra,https://www.safra.com.br/,652,Forte,100,93,74,69,53,54,20,76,81,70,77
+5,Nubank,https://nubank.com.br/,625,Em construção,100,78,51,75,39,56,50,84,73,64,74
+6,PagBank,https://pagbank.com.br/,616,Em construção,100,78,81,50,55,61,30,66,76,48,73
+7,Agibank,https://www.agibank.com.br/,555,Em construção,100,71,48,62,34,58,25,78,58,86,62
+8,BRB,https://www.brb.com.br/,543,Em construção,100,78,54,66,6,53,31,80,59,74,79
+9,BS2,https://www.bancobs2.com.br/,533,Em construção,100,78,57,72,17,60,22,55,63,44,76
+10,PicPay,https://picpay.com/,526,Em construção,100,90,62,57,12,35,12,85,55,91,71
+11,Banestes,https://www.banestes.com.br/,506,Em construção,100,63,33,48,21,55,35,76,47,100,71
+12,Sicoob,https://www.sicoob.com.br/,503,Em construção,100,64,39,41,38,52,16,84,67,59,71
+13,Inter,https://inter.co/,465,Em construção,100,60,39,64,4,44,6,74,64,77,76
+14,Will Bank,https://www.willbank.com.br/,335,Fraca,100,69,35,0,12,51,9,45,64,53,22
