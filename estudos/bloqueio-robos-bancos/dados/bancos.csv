@@ -1,0 +1,36 @@
+banco,site,2026-10,2026-11,2026-12,camada_de_borda_2026-12-08,robots_txt_status,robots_bloqueia_robos_de_ia,indexado_no_google
+Agibank,https://www.agibank.com.br/,medido,medido,medido,CloudFront,200,não,-
+BRB,https://www.brb.com.br/,medido,medido,medido,,200,não verificável,-
+BS2,https://www.bancobs2.com.br/,medido,medido,medido,,200,não,-
+BTG Pactual,https://www.btgpactual.com/,sem texto sem JavaScript,sem texto sem JavaScript,sem texto sem JavaScript,Akamai,200,não,-
+BV,https://www.bv.com.br/,sem resposta,sem resposta,sem resposta,,sem resposta,não verificável,-
+Banco ABC,https://www.abcbrasil.com.br/,403,403,403,não identificada (página própria),403,não verificável,sim
+Banco Original,https://www.original.com.br/,403,403,403,Akamai,403,não verificável,sim
+Banco Pan,https://www.bancopan.com.br/,403,403,403,Akamai,403,não verificável,sim
+Banco do Brasil,https://www.bb.com.br/,sem texto sem JavaScript,sem texto sem JavaScript,sem texto sem JavaScript,Cloudflare,200,não,-
+Banco do Nordeste,https://www.bnb.gov.br/,medido,medido,cobertura abaixo de 70%,,200,não,-
+Banestes,https://www.banestes.com.br/,medido,medido,medido,Akamai,200,não,-
+Banrisul,https://www.banrisul.com.br/,sem texto sem JavaScript,sem texto sem JavaScript,sem texto sem JavaScript,,200,não,-
+Bradesco,https://banco.bradesco/html/classic/index.shtm,medido,medido,403,Akamai,403,não verificável,sim
+C6 Bank,https://www.c6bank.com.br/,403,403,403,Cloudflare + Cloudflare(página de erro),403,não verificável,sim
+Caixa,https://www.caixa.gov.br/,redirecionamento,302,403,Azion,403,não verificável,sim
+Citi Brasil,https://www.citibank.com.br/,sem texto sem JavaScript,sem texto sem JavaScript,sem texto sem JavaScript,Akamai,200,não,-
+Cora,https://www.cora.com.br/,medido,medido,medido,Cloudflare + Vercel,200,não,-
+Daycoval,https://www.daycoval.com.br/,sem texto sem JavaScript,sem texto sem JavaScript,sem texto sem JavaScript,,200,não,-
+Digio,https://www.digio.com.br/,403,403,403,Akamai (página de erro),403,não verificável,sim
+Inter,https://inter.co/,medido,medido,medido,CloudFront,200,não,-
+Itaú,https://www.itau.com.br/,403,403,403,Akamai,403,não verificável,sim
+Mercado Pago,https://www.mercadopago.com.br/,medido,medido,medido,CloudFront,200,não,-
+Mercantil,https://www.bancomercantil.com.br/,sem texto sem JavaScript,sem texto sem JavaScript,sem texto sem JavaScript,F5,404,não (sem robots.txt),-
+Neon,https://neon.com.br/,medido,medido,medido,CloudFront,200,não,-
+Next,https://next.me/,sem resposta,sem resposta,403,Akamai (página de erro),403,não verificável,sim
+Nubank,https://nubank.com.br/,medido,medido,medido,CloudFront,200,não,-
+PagBank,https://pagbank.com.br/,medido,medido,medido,CloudFront + Cloudflare,200,não,-
+PicPay,https://picpay.com/,medido,medido,medido,CloudFront,200,não,-
+Safra,https://www.safra.com.br/,medido,medido,medido,Akamai,200,não,-
+Santander,https://www.santander.com.br/,403,403,403,Akamai (página de erro),403,não verificável,sim
+Sicoob,https://www.sicoob.com.br/,medido,medido,medido,Cloudflare,200,não,-
+Sicredi,https://www.sicredi.com.br/,403,403,403,Akamai,403,não verificável,sim
+Sofisa,https://www.sofisa.com.br/,403,403,403,Akamai,403,não verificável,sim
+Will Bank,https://www.willbank.com.br/,fora da lista,medido,medido,CloudFront,403,não verificável,-
+XP,https://www.xpi.com.br/,403,403,403,Akamai,403,não verificável,sim

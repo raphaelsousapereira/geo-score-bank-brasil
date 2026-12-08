@@ -1,0 +1,672 @@
+{
+ "data": "2026-12-08T11:04:24Z",
+ "robo": "PANDORA-Audit/1.0 (+auditoria tecnica; respeita robots.txt)",
+ "origem": "rede de nuvem (datacenter); uma requisição ao robots.txt e uma à home por banco",
+ "bancos": [
+  {
+   "banco": "Agibank",
+   "url": "https://www.agibank.com.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 4,
+    "texto": "User-agent: *\nAllow: /\n\nSitemap: https://agibank.com.br/sitemap.xml"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "CloudFront"
+    ],
+    "server": "",
+    "final": "https://agibank.com.br/"
+   }
+  },
+  {
+   "banco": "Banco do Nordeste",
+   "url": "https://www.bnb.gov.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 0,
+    "texto": ""
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [],
+    "server": "",
+    "final": "https://www.bnb.gov.br/"
+   }
+  },
+  {
+   "banco": "Banestes",
+   "url": "https://www.banestes.com.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 5,
+    "texto": "User-agent: *\r\nDisallow: /*.pdf$\r\nDisallow: /banestik/ #páginas do banestik foram retiradas, mas existe um sistema que não podemos excluir do servidor\r\nDisallow: /netbtk/ #páginas do banestik foram retiradas, mas existe um sistema que não podemos excluir do servidor\r\nDisallow: /downloads/email/*.jpg$ #imagens usadas nas assinaturas de email\r\n"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "Akamai"
+    ],
+    "server": "",
+    "final": "https://www.banestes.com.br/"
+   }
+  },
+  {
+   "banco": "Bradesco",
+   "url": "https://banco.bradesco/html/classic/index.shtm",
+   "robots": {
+    "status": 403,
+    "erro": null
+   },
+   "home": {
+    "status": 403,
+    "erro": null,
+    "camada": [
+     "Akamai"
+    ],
+    "server": "akamaighost",
+    "final": "https://banco.bradesco/html/classic/index.shtm"
+   }
+  },
+  {
+   "banco": "BRB",
+   "url": "https://www.brb.com.br/",
+   "robots": {
+    "status": 200,
+    "html_em_vez_de_robots": true
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [],
+    "server": "",
+    "final": "https://novo.brb.com.br/"
+   }
+  },
+  {
+   "banco": "BS2",
+   "url": "https://www.bancobs2.com.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 8,
+    "texto": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://www.bancobs2.com.br/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [],
+    "server": "",
+    "final": "https://www.bancobs2.com.br/"
+   }
+  },
+  {
+   "banco": "Cora",
+   "url": "https://www.cora.com.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 43,
+    "texto": "User-Agent: *\nAllow: /blog/wp-admin/admin-ajax.php\nDisallow: /cdn-cgi/\nDisallow: /componentes-testes/\nDisallow: /playground/\nDisallow: /blog/wp-admin/\nDisallow: /blog/wp-login.php\nDisallow: /blog/wp-signup.php\nDisallow: /blog/wp-register.php\nDisallow: /blog/xmlrpc.php\nDisallow: /blog/wp-cron.php\nDisallow: /blog/wp-trackback.php\nDisallow: /blog/readme.html\nDisallow: /blog/license.txt\nDisallow: /blog/?s=\nDisallow: /blog/*?s=\nDisallow: /blog/feed/\nDisallow: /blog/*/feed/\nDisallow: /blog/comments/feed/\nDisallow: /blog/*/comments/feed/\nDisallow: /blog/trackback/\nDisallow: /blog/*/trackback/\nDisallow: /blog/embed/\nDisallow: /blog/*/embed/\nDisallow: /blog/*?embed=true\nDisallow: /blog/obrigado/\nDisallow: /blog/*/obrigado/\nDisallow: /blog/tag/\nDisallow: /blog/*/tag/\nDisallow: /blog/*?fb_comment_id=\nDisallow: /blog/*?ia_markup=\nDisallow: /blog/*?e-page-\nDisallow: /blog/*?utm_\nDisallow: /blog/*?gclid=\nDisallow: /blog/*?fbclid=\nDisallow: /blog/*?replytocom=\nDisallow: /blog/*?preview=\nDisallow: /blog/*?p=\nDisallow: /blog/*?page_id=\nDisallow: /blog/*?attachment_id=\n\nSitemap: https://www.cora.com.br/sitemap.xml\nSitemap: https://blog.cora.com.br/blog/sitemap_index.xml\n"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "Cloudflare",
+     "Vercel"
+    ],
+    "server": "cloudflare",
+    "final": "https://www.cora.com.br/"
+   }
+  },
+  {
+   "banco": "Inter",
+   "url": "https://inter.co/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 14,
+    "texto": "User-agent: *\nAllow: /\nDisallow: /forms-test\nDisallow: /navigation-test\nDisallow: /responsive-test\nDisallow: /images-assets-test\nDisallow: /layout-test\nDisallow: /styles-test\nDisallow: /fonts-test\nDisallow: /banco-inter-components\nDisallow: /seo-test\nDisallow: /performance-test\nSitemap: https://inter.co/sitemap.xml\nHost: https://inter.co\n"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "CloudFront"
+    ],
+    "server": "amazons3",
+    "final": "https://inter.co/us/"
+   }
+  },
+  {
+   "banco": "Mercado Pago",
+   "url": "https://www.mercadopago.com.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 16,
+    "texto": "User-Agent: *\nDisallow: /checkout/*\nDisallow: /growth*\nDisallow: /registration-mp*\nDisallow: /point/preference*\nDisallow: /point/buyingflow*\nDisallow: /ajuda/form*\nSitemap: https://www.mercadopago.com.br/seo/sitemaps/files/cm_landing_www/MLB/sitemap_index.xml\nUser-agent: Googlebot-Image\nDisallow:\nUser-agent: Mediapartners-Google\nDisallow:\nUser-agent: Adsbot-Google\nDisallow:\nUser-agent: Twitterbot\nDisallow:\n"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "CloudFront"
+    ],
+    "server": "",
+    "final": "https://www.mercadopago.com.br/"
+   }
+  },
+  {
+   "banco": "Neon",
+   "url": "https://neon.com.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 4,
+    "texto": "User-Agent: *\nAllow: /\n\nSitemap: https://neon.com.br/sitemap.xml\n"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "CloudFront"
+    ],
+    "server": "",
+    "final": "https://neon.com.br/"
+   }
+  },
+  {
+   "banco": "Nubank",
+   "url": "https://nubank.com.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 498,
+    "texto": "User-Agent: DatoCmsSearchBot\nAllow: /\nDisallow: /indicacao/pj\nDisallow: /pedir/ultravioleta-app\nDisallow: /empresas/abra-sua-conta\nDisallow: /pezinho-teste\nDisallow: /pedir/nu\nDisallow: /indicacao/ultravioleta\nDisallow: /indicacao/empresas\nDisallow: /indicacao/nu\nDisallow: /pedir/ultravioleta\nDisallow: /testing\nDisallow: /verify-email\nDisallow: /verificacao-de-email\nDisallow: /configuracao-de-notificacoes\nDisallow: /transparencia/cessao-creditos-desenrola\nDisallow: /contatos/ouvidoria-formulario-fechado\nDisallow: /desativar-recebimento-de-email\nDisallow: /pedir-consentimento-u18\nDisallow: /_abra-no-app\nDisallow: /scr-antiga\nDisallow: /satisfacao-atendimento-email\nDisallow: /teste-institutional\nDisallow: /contratos/antecipacao\nDisallow: /contratos/termos-e-condicoes-renegociar-multiplos-debitos\nDisallow: /contratos/contrato-de-renegociacao-do-emprestimo-para-capital-de-giro-fgi-peac\nDisallow: /contratos/renegociar-emprestimo-capital-de-giro-atrasado\nDisallow: /contratos/termos-e-condicoes-emprestimo-capital-de-giro-fgi-peac\nDisallow: /contratos/termos-e-condicoes-emprestimo-consignado-cidade-sao-paulo\nDisallow: /contratos/termos-e-condicoes-emprestimo-consignado-siape\nDisallow: /contratos/nucel\nDisallow: /transparencia/politicas-de-privacidade-e-seguranca/privacy-notice\nDisallow: /contratos/reorganizar-emprestimo-capital-de-giro\nDisallow: /nu-enterprises/nucoin\nDisallow: /nu-enterprises/nupay/recorrencia\nDisallow: /empresas/grupo-boticario\nDisallow: /nu/nucel-tabela\nDisallow: /nu/conta/caixinha-turbo-app\nDisallow: /nu-enterprises/nupay\nDisallow: /nu-enterprises/nupay/credito-adicional\nDisallow: /nu/conta/pix-app\nDisallow: /empresas/solucoes-para-cobranca/teste-tap-to-pay\nDisallow: /nu/cartao/passa-tudo-no-credito-app\nDisallow: /nu-enterprises/nupay/api-de-qualificacao\nDisallow: /nu/cartao/passa-tudo-no-credito-app-cash-in\nDisallow: /nu/seguros/residencial\nDisallow: /nu-empresas-sebrae-conteudos\nDisallow: /empresas/parceria-assis-nu-empresas\nDisallow: /testes-formatacao\nDisallow: /all-blocks\nDisallow: /datas-sazonais-para-crescer-o-negocio\nDisallow: /datas-sazonais-para-crescer-seu-negocio\nDisallow: /sinais-nupay-app\nDisallow: /boas-vindas-a-cconta-nu-empresas\nDisallow: /boas-vindas-a-conta-nu-empresas\nDisallow: /nu/conta/para-menor-de-18-anos-app\nDisallow: /sinais\nDisallow: /nu/emprestimos/consignados-app\nDisallow: /nu-design-day-inscricao\nDisallow: /hero-5\nDisallow: /sinais-nucel-app\nDisallow: /blocks-blog\nDisallow: /teste-gui-3\nDisallow: /hero-4\nDisallow: /hero-3\nDisallow: /hero-2\nDisallow: /hero-10\nDisallow: /hero-9\nDisallow: /hero-8\nDisallow: /hero-7\nDisallow: /hero-6\nDisallow: /contratos/termos-e-condicoes-cartao-nubank-novo\nDisallow: /empresas/nupay-empresas\nDisallow: /nu/cartao/limite-app\nDisallow: /nu-enterprises\nDisallow: /nu/teste-bloco-website-platform-2\nDisallow: /nu/nucel-app\nDisallow: /nu/emprestimos-app\nDisallow: /nu/caixinhas-app\nDisallow: /nu/nucoin-app\nDisallow: /nu/emprestimo-pessoal-app\nDisallow: /indicacao/pj\nDisallow: /pedir/ultravioleta-app\nDisallow: /empresas/abra-sua-conta\nDisallow: /pezinho-teste\nDisallow: /pedir/nu\nDisallow: /indicacao/ultravioleta\nDisallow: /indicacao/empresas\nDisallow: /indicacao/nu\nDisallow: /pedir/ultravioleta\nDisallow: /testing\nDisallow: /verify-email\nDisallow: /verificacao-de-email\nDisallow: /configuracao-de-notificacoes\nDisallow: /transparencia/cessao-creditos-desenrola\nDisallow: /contatos/ouvidoria-formulario-fechado\nDisallow: /desativar-recebimento-de-email\nDisallow: /pedir-consentimento-u18\nDisallow: /_abra-no-app\nDisallow: /scr-antiga\nDisallow: /satisfacao-atendimento-email\nDisallow: /teste-institutional\nDisallow: /contratos/antecipacao\nDisallow: /contratos/termos-e-condicoes-renegociar-multiplos-debitos\nDisallow: /contratos/contrato-de-renegociacao-do-emprestimo-para-capital-de-giro-fgi-peac\nDisallow: /contratos/renegociar-emprestimo-capital-de-giro-atrasado\nDisallow: /contratos/termos-e-condicoes-emprestimo-capital-de-giro-fgi-peac\nDisallow: /contratos/termos-e-condicoes-emprestimo-consignado-cidade-sao-paulo\nDisallow: /contratos/termos-e-condicoes-emprestimo-consignado-siape\nDisallow: /contratos/nucel\nDisallow: /transparencia/politicas-de-privacidade-e-seguranca/privacy-notice\nDisallow: /contratos/reorganizar-emprestimo-capital-de-giro\nDisallow: /nu-enterprises/nucoin\nDisallow: /nu-enterprises/nupay/recorrencia\nDisallow: /empresas/grupo-boticario\nDisallow: /nu/nucel-tabela\nDisallow: /nu/conta/caixinha-turbo-app\nDisallow: /nu-enterprises/nupay\nDisallow: /nu-enterprises/nupay/credito-adicional\nDisallow: /nu/conta/pix-app\nDisallow: /empresas/solucoes-para-cobranca/teste-tap-to-pay\nDisallow: /nu/cartao/passa-tudo-no-credito-app\nDisallow: /nu-enterprises/nupay/api-de-qualificacao\nDisallow: /nu/cartao/passa-tudo-no-credito-app-cash-in\nDisallow: /nu/seguros/residencial\nDisallow: /nu-empresas-sebrae-conteudos\nDisallow: /empresas/parceria-assis-nu-empresas\nDisallow: /testes-formatacao\nDisallow: /all-blocks\nDisallow: /datas-sazonais-para-crescer-o-negocio\nDisallow: /datas-sazonais-para-crescer-seu-negocio\nDisallow: /sinais-nupay-app\nDisallow: /boas-vindas-a-cconta-nu-empresas\nDisallow: /boas-vindas-a-conta-nu-empresas\nDisallow: /nu/conta/para-menor-de-18-anos-app\nDisallow: /sinais\nDisallow: /nu/emprestimos/consignados-app\nDisallow: /nu-design-day-inscricao\nDisallow: /hero-5\nDisallow: /sinais-nucel-app\nDisallow: /blocks-blog\nDisallow: /teste-gui-3\nDisallow: /hero-4\nDisallow: /hero-3\nDisallow: /hero-2\nDisallow: /hero-10\nDisallow: /hero-9\nDisallow: /hero-8\nDisallow: /hero-7\nDisallow: /hero-6\nDisallow: /contratos/termos-e-condicoes-cartao-nubank-novo\nDisallow: /empresas/nupay-empresas\nDisallow: /nu/cartao/limite-app\nDisallow: /nu-enterprises\nDisallow: /nu/teste-bloco-website-platform-2\nDisallow: /nu/nucel-app\nDisallow: /nu/emprestimos-app\nDisallow: /nu/caixinhas-app\nDisallow: /nu/nucoin-app\nDisallow: /nu/emprestimo-pessoal-app\nDisallow: /indicacao/pj\nDisallow: /pedir/ultravioleta-app\nDisallow: /empresas/abra-sua-conta\nDisallow: /pezinho-teste\nDi"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "CloudFront"
+    ],
+    "server": "istio-envoy",
+    "final": "https://nubank.com.br/"
+   }
+  },
+  {
+   "banco": "PagBank",
+   "url": "https://pagbank.com.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 14,
+    "texto": "User-agent: *\nAllow: /sitemap\nDisallow: /buscar\nDisallow: /campanhas/condicoes-comerciais/adesao.html\nDisallow: /content-security-policy.json\nDisallow: /csp-report\nDisallow: /checkout/\nDisallow: /maintenance.html\nDisallow: /maintenance_manut.html\nDisallow: /publicador/\nDisallow: /venda-presencial/comprovantes.jhtml\nDisallow: /venda-presencial/conclusion.html\n\nSitemap: https://pagbank.com.br/sitemap-index.xml"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "CloudFront",
+     "Cloudflare"
+    ],
+    "server": "cloudflare",
+    "final": "https://pagbank.com.br/"
+   }
+  },
+  {
+   "banco": "PicPay",
+   "url": "https://picpay.com/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 14,
+    "texto": "User-agent: *\nAllow: /pt-br/\nAllow: /en-us/\nAllow: /.well-known/assetlinks.json\nAllow: /ads.txt\nAllow: /app-ads.txt\nDisallow: /footer\nDisallow: /nav\nDisallow: /metadata\nDisallow: /fragments\nDisallow: /spreadsheets\nDisallow: /redirects\nDisallow: /pages-metadata\nSitemap: https://picpay.com/sitemap.xml"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "CloudFront"
+    ],
+    "server": "",
+    "final": "https://picpay.com/pt-br/pf"
+   }
+  },
+  {
+   "banco": "Safra",
+   "url": "https://www.safra.com.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [
+     "amazonbot",
+     "applebot-extended",
+     "chatgpt-user",
+     "claude-user",
+     "claudebot",
+     "google-extended",
+     "gptbot",
+     "meta-externalagent",
+     "oai-searchbot",
+     "perplexity-user",
+     "perplexitybot"
+    ],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 22,
+    "texto": "User-agent: *\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: ClaudeBot\nUser-agent: Claude-User\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: Google-Extended\nUser-agent: meta-externalagent\nUser-agent: cohere-ai\nUser-agent: AI2Bot\nUser-agent: Applebot-Extended\nUser-agent: Amazonbot\nUser-agent: YouBot\nAllow: /\nDisallow: /data/\nDisallow: /external-files/\nDisallow: /safra-asset/*.pdf\nContent-Signal: ai-train=no, search=yes, ai-input=yes\n\nSitemap: https://www.safra.com.br/sitemap.xml"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "Akamai"
+    ],
+    "server": "",
+    "final": "https://www.safra.com.br/"
+   }
+  },
+  {
+   "banco": "Sicoob",
+   "url": "https://www.sicoob.com.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [
+     "googlebot"
+    ],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 69,
+    "texto": "\nUser-agent: *\n\n\nAllow: /\n\n\nUser-agent: Googlebot\n\nAllow: /\n\n \n\nUser-agent: Googlebot-Image\n\n \nAllow: /\n\n \n\n\nUser-agent: Mediapartners-Google\n\n\nAllow: /\n\n \n\n\nUser-agent: Adsbot-Google\n\n\nAllow: /\n\n \n\n \n\nUser-agent: AdsBot-Google-Mobile-Apps\n\n\nAllow: /\n\n \n\n\nUser-agent: Googlebot-News\n\n\nAllow: /\n\n \n\n\nUser-agent: Googlebot-Video\n \n\nAllow: /\n\n \n\n\nUser-agent: AdsBot-Google-Mobile\n\n \n\nAllow: /\n\n\n"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "Cloudflare"
+    ],
+    "server": "cloudflare",
+    "final": "https://www.sicoob.com.br/"
+   }
+  },
+  {
+   "banco": "Will Bank",
+   "url": "https://www.willbank.com.br/",
+   "robots": {
+    "status": 403,
+    "erro": null
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "CloudFront"
+    ],
+    "server": "amazons3",
+    "final": "https://www.willbank.com.br/"
+   }
+  },
+  {
+   "banco": "BTG Pactual",
+   "url": "https://www.btgpactual.com/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 5,
+    "texto": "User-agent: *\nAllow: /\nDisallow: /login\n\nSitemap: https://www.btgpactual.com/sitemap.xml"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "Akamai"
+    ],
+    "server": "",
+    "final": "https://www.btgpactual.com/"
+   }
+  },
+  {
+   "banco": "BV",
+   "url": "https://www.bv.com.br/",
+   "robots": {
+    "status": null,
+    "erro": "TimeoutError: The read operation timed out"
+   },
+   "home": {
+    "status": null,
+    "erro": "TimeoutError: The read operation timed out",
+    "camada": [],
+    "server": "",
+    "final": ""
+   }
+  },
+  {
+   "banco": "Banco ABC",
+   "url": "https://www.abcbrasil.com.br/",
+   "robots": {
+    "status": 403,
+    "erro": null
+   },
+   "home": {
+    "status": 403,
+    "erro": null,
+    "camada": [],
+    "server": "",
+    "final": "https://www.abcbrasil.com.br/"
+   }
+  },
+  {
+   "banco": "Banco Original",
+   "url": "https://www.original.com.br/",
+   "robots": {
+    "status": 403,
+    "erro": null
+   },
+   "home": {
+    "status": 403,
+    "erro": null,
+    "camada": [
+     "Akamai"
+    ],
+    "server": "",
+    "final": "https://www.original.com.br/"
+   }
+  },
+  {
+   "banco": "Banco Pan",
+   "url": "https://www.bancopan.com.br/",
+   "robots": {
+    "status": 403,
+    "erro": null
+   },
+   "home": {
+    "status": 403,
+    "erro": null,
+    "camada": [
+     "Akamai"
+    ],
+    "server": "akamaighost",
+    "final": "https://www.bancopan.com.br/"
+   }
+  },
+  {
+   "banco": "Banco do Brasil",
+   "url": "https://www.bb.com.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 8,
+    "texto": "User-agent: *\nDisallow: /docs/pub/\nDisallow: /docs/portal/\nDisallow: /docs/pub/*.pdf$\nDisallow: /docs/sitesp/sustentabilidade/hotsite_Internet.html\nDisallow: /pbb/s001t006p002,500965,502412,8,1,1,2.bb\nDisallow: /portalbb/\nSitemap: https://cdn.bb.com.br/wp-content/uploads/bb-seo/sitemap.xml"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "Cloudflare"
+    ],
+    "server": "cloudflare",
+    "final": "https://www.bb.com.br/"
+   }
+  },
+  {
+   "banco": "Banrisul",
+   "url": "https://www.banrisul.com.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 8,
+    "texto": "User-agent: *\r\nDisallow: /bob/site/link/remuneracao-colaboradores.html\r\nDisallow: /bob/site/link/midias/*_Remuneracao-colaboradores-*\r\nDisallow: /bob/site/link/midias/*_remuneracao-colaboradores-*\r\nDisallow: /bob/link/*\r\nDisallow: /bob/data/*\r\nDisallow: /bob/Download/*\r\nDisallow: /bob/MULTIMIDIA/*"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [],
+    "server": "",
+    "final": "https://www.banrisul.com.br/"
+   }
+  },
+  {
+   "banco": "C6 Bank",
+   "url": "https://www.c6bank.com.br/",
+   "robots": {
+    "status": 403,
+    "erro": null
+   },
+   "home": {
+    "status": 403,
+    "erro": null,
+    "camada": [
+     "Cloudflare",
+     "Cloudflare(página de erro)"
+    ],
+    "server": "cloudflare",
+    "final": "https://www.c6bank.com.br/"
+   }
+  },
+  {
+   "banco": "Caixa",
+   "url": "https://www.caixa.gov.br/",
+   "robots": {
+    "status": 403,
+    "erro": null
+   },
+   "home": {
+    "status": 403,
+    "erro": null,
+    "camada": [],
+    "server": "azion webserver",
+    "final": "https://www.caixa.gov.br/"
+   }
+  },
+  {
+   "banco": "Citi Brasil",
+   "url": "https://www.citibank.com.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 4,
+    "texto": "User-agent: *\r\nAllow: /\r\n\r\nSitemap: https://corporateportal.brazil.citibank.com/sitemap.xml"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "Akamai"
+    ],
+    "server": "",
+    "final": "https://corporateportal.brazil.citibank.com/index.htm"
+   }
+  },
+  {
+   "banco": "Daycoval",
+   "url": "https://www.daycoval.com.br/",
+   "robots": {
+    "status": 200,
+    "bots_citados": [
+     "bingbot",
+     "googlebot"
+    ],
+    "bots_bloqueados_raiz": [],
+    "estrela_bloqueia_raiz": false,
+    "linhas": 74,
+    "texto": "# robots.txt para www.daycoval.com.br\n# Última atualização: 2026-01-15\n\n# Permitir todos os bots principais\nUser-agent: *\nAllow: /\n\n# Bloquear áreas administrativas e sensíveis\nDisallow: /atendimento/registrar-nova-solicitacao\nDisallow: /atendimento/acompanhe-seu-atendimento\nDisallow: /institucional/cet\nDisallow: /institucional/espelho\nDisallow: /institucional/dccespelhocontrato\nDisallow: /credito-imobiliario/area-cliente\nDisallow: /investimentos/servicos-fiduciarios/informe-rendimentos/detalhes\nDisallow: /investimentos/servicos-fiduciarios/informacoes-cotista/detalhes\nDisallow: /investimentos/servicos-fiduciarios/ofertas/detalhes\nDisallow: /atendimento/acompanhe-seu-atendimento/*\n\n# Bloquear arquivos e diretórios técnicos\nDisallow: /web.config\nDisallow: /*.json$\nDisallow: /assets/js/\nDisallow: /assets/libs/\nDisallow: /node_modules/\nDisallow: /*?*utm_*\nDisallow: /*?*ref=*\nDisallow: /*?*source=*\n\n# Permitir acesso a recursos importantes\nAllow: /assets/img/\nAllow: /assets/fonts/\nAllow: /assets/sass/\nAllow: /assets/svg/\nAllow: /content/\n\n# Regras específicas para Googlebot\nUser-agent: Googlebot\nAllow: /\nCrawl-delay: 0\n\n# Regras específicas para Googlebot-Image\nUser-agent: Googlebot-Image\nAllow: /assets/img/\nAllow: /assets/svg/\nDisallow: /\n\n# Regras específicas para Bingbot\nUser-agent: Bingbot\nAllow: /\nCrawl-delay: 1\n\n# Bloquear bots maliciosos e scrapers\nUser-agent: AhrefsBot\nCrawl-delay: 10\n\nUser-agent: SemrushBot\nCrawl-delay: 10\n\nUser-agent: MJ12bot\nCrawl-delay: 10\n\nUser-agent: DotBot\nDisallow: /\n\nUser-agent: BLEXBot\nDisallow: /\n\n# Sitemaps\nSitemap: https://www.daycoval.com.br/sitemap.xml\n\n# Sitemaps externos (blog)\nSitemap: https://blog.daycoval.com.br/sitemap.xml\nSitemap: https://blog.daycoval.com.br/sitemap_index.xml\n"
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [],
+    "server": "nginx",
+    "final": "https://www.daycoval.com.br/"
+   }
+  },
+  {
+   "banco": "Digio",
+   "url": "https://www.digio.com.br/",
+   "robots": {
+    "status": 403,
+    "erro": null
+   },
+   "home": {
+    "status": 403,
+    "erro": null,
+    "camada": [],
+    "server": "",
+    "final": "https://www.digio.com.br/"
+   }
+  },
+  {
+   "banco": "Itaú",
+   "url": "https://www.itau.com.br/",
+   "robots": {
+    "status": 403,
+    "erro": null
+   },
+   "home": {
+    "status": 403,
+    "erro": null,
+    "camada": [
+     "Akamai"
+    ],
+    "server": "akamaighost",
+    "final": "https://www.itau.com.br/"
+   }
+  },
+  {
+   "banco": "Mercantil",
+   "url": "https://www.bancomercantil.com.br/",
+   "robots": {
+    "status": 404,
+    "erro": null
+   },
+   "home": {
+    "status": 200,
+    "erro": null,
+    "camada": [
+     "F5"
+    ],
+    "server": "",
+    "final": "https://www.bancomercantil.com.br/"
+   }
+  },
+  {
+   "banco": "Next",
+   "url": "https://next.me/",
+   "robots": {
+    "status": 403,
+    "erro": null
+   },
+   "home": {
+    "status": 403,
+    "erro": null,
+    "camada": [],
+    "server": "",
+    "final": "https://next.me/"
+   }
+  },
+  {
+   "banco": "Santander",
+   "url": "https://www.santander.com.br/",
+   "robots": {
+    "status": 403,
+    "erro": null
+   },
+   "home": {
+    "status": 403,
+    "erro": null,
+    "camada": [],
+    "server": "",
+    "final": "https://www.santander.com.br/"
+   }
+  },
+  {
+   "banco": "Sicredi",
+   "url": "https://www.sicredi.com.br/",
+   "robots": {
+    "status": 403,
+    "erro": null
+   },
+   "home": {
+    "status": 403,
+    "erro": null,
+    "camada": [
+     "Akamai"
+    ],
+    "server": "akamaighost",
+    "final": "https://www.sicredi.com.br/"
+   }
+  },
+  {
+   "banco": "Sofisa",
+   "url": "https://www.sofisa.com.br/",
+   "robots": {
+    "status": 403,
+    "erro": null
+   },
+   "home": {
+    "status": 403,
+    "erro": null,
+    "camada": [
+     "Akamai"
+    ],
+    "server": "akamaighost",
+    "final": "https://www.sofisa.com.br/"
+   }
+  },
+  {
+   "banco": "XP",
+   "url": "https://www.xpi.com.br/",
+   "robots": {
+    "status": 403,
+    "erro": null
+   },
+   "home": {
+    "status": 403,
+    "erro": null,
+    "camada": [
+     "Akamai"
+    ],
+    "server": "akamaighost",
+    "final": "https://www.xpi.com.br/"
+   }
+  }
+ ]
+}

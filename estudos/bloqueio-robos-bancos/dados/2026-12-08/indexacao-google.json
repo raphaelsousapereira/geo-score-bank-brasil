@@ -1,0 +1,108 @@
+{
+ "data": "2026-12-08",
+ "fonte": "Google (busca site:dominio via API Serper, gl=br, 10 resultados)",
+ "bancos": {
+  "Bradesco": {
+   "dominio": "banco.bradesco",
+   "resultados_organicos": 10,
+   "exemplo": [
+    "https://banco.bradesco/dividas"
+   ]
+  },
+  "Banco ABC": {
+   "dominio": "abcbrasil.com.br",
+   "resultados_organicos": 10,
+   "exemplo": [
+    "https://www.abcbrasil.com.br/",
+    "https://ri.abcbrasil.com.br/"
+   ]
+  },
+  "Banco Original": {
+   "dominio": "original.com.br",
+   "resultados_organicos": 10,
+   "exemplo": [
+    "https://www.original.com.br/",
+    "https://www.original.com.br/seguranca.html"
+   ]
+  },
+  "Banco Pan": {
+   "dominio": "bancopan.com.br",
+   "resultados_organicos": 10,
+   "exemplo": [
+    "https://renegocie.bancopan.com.br/",
+    "https://www.bancopan.com.br/"
+   ]
+  },
+  "C6 Bank": {
+   "dominio": "c6bank.com.br",
+   "resultados_organicos": 10,
+   "exemplo": [
+    "https://www.c6bank.com.br/",
+    "https://emprestimo.c6bank.com.br/"
+   ]
+  },
+  "Caixa": {
+   "dominio": "caixa.gov.br",
+   "resultados_organicos": 10,
+   "exemplo": [
+    "https://ri.caixa.gov.br/",
+    "https://servicossociais.caixa.gov.br/"
+   ]
+  },
+  "Digio": {
+   "dominio": "digio.com.br",
+   "resultados_organicos": 10,
+   "exemplo": [
+    "https://consignadoprivado.digio.com.br/",
+    "https://www.digio.com.br/"
+   ]
+  },
+  "Itaú": {
+   "dominio": "itau.com.br",
+   "resultados_organicos": 10,
+   "exemplo": [
+    "https://carreiras.itau.com.br/",
+    "https://www.itau.com.br/"
+   ]
+  },
+  "Next": {
+   "dominio": "next.me",
+   "resultados_organicos": 10,
+   "exemplo": [
+    "https://next.me/"
+   ]
+  },
+  "Santander": {
+   "dominio": "santander.com.br",
+   "resultados_organicos": 10,
+   "exemplo": [
+    "https://www.santander.com.br/",
+    "https://investimentos.santander.com.br/"
+   ]
+  },
+  "Sicredi": {
+   "dominio": "sicredi.com.br",
+   "resultados_organicos": 10,
+   "exemplo": [
+    "https://developers.sicredi.com.br/",
+    "https://ri.sicredi.com.br/"
+   ]
+  },
+  "Sofisa": {
+   "dominio": "sofisa.com.br",
+   "resultados_organicos": 10,
+   "exemplo": [
+    "https://www.sofisa.com.br/",
+    "https://conta.sofisa.com.br/"
+   ]
+  },
+  "XP": {
+   "dominio": "xpi.com.br",
+   "resultados_organicos": 10,
+   "exemplo": [
+    "https://private.xpi.com.br/",
+    "https://trader.xpi.com.br/"
+   ]
+  }
+ }
+}

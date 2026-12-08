@@ -114,6 +114,7 @@ navegador.
 
 ## Outros estudos setoriais
 
+- [Bancos fecham a porta para robôs: bloqueio, GEO e SEO (dezembro de 2026)](estudos/bloqueio-robos-bancos/README.md). Quem bloqueia leitores automáticos, onde está o bloqueio e o que o robots.txt de cada banco diz.
 - [GEO Score Saúde Brasil — pré-lançamento, 12 operadoras, ainda sem notas](estudos/geo-score-saude-brasil/README.md). Estudo independente, com metodologia própria; pontuações dos setores não são diretamente comparáveis.
 
 ## Autoria
